@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Persistent data
+/db/*
+!/db/.gitkeep
+
+# Generated board exports
+/out/*
+!/out/.gitkeep
+
+# Environment variables
+.env
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# SQLite (precaution)
+*.sqlite3
