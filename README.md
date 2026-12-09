@@ -215,6 +215,4 @@ The APIs can be tested using Postman with `Content-Type: application/json` for P
 
 Since this was an assignment implementation. Authentication, authorization, production CSRF configuration and deployment security are outside its current scope. The admin field represents team ownership information, not an authenticated permission check. File locking works within one process only. There is no pagination, database indexing or automatic recovery of corrupted JSON. These are areas that could be improved if the application were extended for production use.
 
-## Submission
 
-The final ZIP should contain the source code, original base classes, `requirements.txt` and this README. Generated database files, exported reports, the virtual environment, installed libraries, Git metadata and Python cache files should be excluded. The application creates its storage and export directories as needed.
