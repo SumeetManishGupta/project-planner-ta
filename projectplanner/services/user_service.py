@@ -93,3 +93,26 @@ class UserService(UserBase):
             user["display_name"] = validated_data.user.display_name
 
         return json.dumps({})
+
+    def get_user_teams(self, request: str) -> str:
+
+        validated_data = UserIdSchema.model_validate_json(request)
+
+        data = self.storage.read()
+
+        if validated_data.id not in data["users"]:
+            raise NotFoundError("User not found")
+
+        result = []
+
+        for team in data["teams"].values():
+
+            if validated_data.id in team["members"]:
+
+                result.append({
+                    "name": team["name"],
+                    "description": team["description"],
+                    "creation_time": team["creation_time"]
+                })
+
+        return json.dumps(result)
